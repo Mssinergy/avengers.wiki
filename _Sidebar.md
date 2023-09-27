@@ -1,5 +1,5 @@
 [Home](Home)
 
-[About page](About page)
+# About
 
 ## Footer
